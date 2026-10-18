@@ -1,12 +1,12 @@
 import './App.css'
-import MyUseRef from './Components/MyUseRef';
+import MyUseRefTimer from './Components/MyUseRefTimer';
 
 function App() {
 // const [showMyUseEffect, setShowMyUseEffect] = useState(true);
   return (
     <>
 
-    <MyUseRef />
+    <MyUseRefTimer />
     {/* <button onClick={() => setShowMyUseEffect(!showMyUseEffect)}>{showMyUseEffect ? 'Hide MyUseEffect' : 'Show MyUseEffect'}
     </button>
 
