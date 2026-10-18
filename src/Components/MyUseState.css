@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+  background-color: #f8fafc;
+}
+
+main > h1 {
+  margin-bottom: 30px;
+  text-align: center;
+  color: #2563eb;
+  font-size: 2rem;
+}
+
+section {
+  margin-bottom: 24px;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 5%);
+}
+
+section h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: #334155;
+  font-size: 1.25rem;
+}
+
+section p {
+  line-height: 1.6;
+  color: #475569;
+}
+
+main hr {
+  display: none;
+}
+
+/* Buttons */
+
+button {
+  margin: 6px 8px 6px 0;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Input */
+
+input {
+  width: 100%;
+  max-width: 350px;
+  margin-right: 10px;
+  padding: 11px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgb(37 99 235 / 15%);
+}
+
+/* Skills list */
+
+ul {
+  display: grid;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background-color: #f1f5f9;
+  border-radius: 8px;
+}
+
+li button {
+  flex-shrink: 0;
+  margin: 0;
+  background-color: #dc2626;
+}
+
+li button:hover {
+  background-color: #b91c1c;
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+  main {
+    margin: 16px auto;
+    padding: 12px;
+  }
+
+  main > h1 {
+    font-size: 1.6rem;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  input {
+    max-width: 100%;
+    margin: 0 0 10px;
+  }
+
+  li {
+    align-items: flex-start;
+  }
+}
