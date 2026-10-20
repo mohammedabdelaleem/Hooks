@@ -1,11 +1,11 @@
 import './App.css'
-import MyUseMemoProducts from './Components/MyUseMemoProducts'
+import Post from './Components/MyUseCallback'
 
 function App() {
 
   return (
     <>
-<MyUseMemoProducts />
+      <Post />
     </>
   )
 }
