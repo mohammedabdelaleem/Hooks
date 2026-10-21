@@ -1,12 +1,15 @@
 import './App.css'
-import Post from './Components/MyUseCallback'
+import Dashboard from './Components/Dashboard'
+import Navbar from './Components/Navbar'
+import ProfileProvider from './Context/ProfileContext'
 
 function App() {
 
   return (
-    <>
-      <Post />
-    </>
+    <ProfileProvider>
+      <Navbar />
+      <Dashboard />
+    </ProfileProvider>
   )
 }
 
