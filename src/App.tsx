@@ -1,7 +1,7 @@
 import './App.css'
 import Dashboard from './Components/Dashboard'
 import Navbar from './Components/Navbar'
-import ProfileProvider from './Context/ProfileContext'
+import ProfileProvider from './Context/Profile/ProfileProvider'
 
 function App() {
 

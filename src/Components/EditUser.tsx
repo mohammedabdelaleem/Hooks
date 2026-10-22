@@ -1,12 +1,16 @@
-import React, { useState } from 'react'
+import React, { useContext } from 'react'
+import ProfileContext  from "../Context/Profile/ProfileContext";
 
 export default function EditUser() {
 
+const { username, setUsername, role, setRole } = useContext(ProfileContext)!;
 
-
+console.log("Render Edit User")
   return (
     <>
     <div>EditUser</div>
+      <h3>Username: {username}</h3>
+      <p>Role: {role}</p>
     <div>
           <label>Username</label>
           <input

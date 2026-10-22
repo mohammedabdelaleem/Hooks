@@ -1,17 +1,12 @@
+import EditUser from "./EditUser";
 
 export default function Profile() {
 
+console.log("Render Profile")
   return (
     <div>
-      <h3>Username: Mohammed</h3>
-      <p>Role: Admin</p>
-
-      <button
-        onClick={() =>{}
-        }
-      >
-        Change User
-      </button>
+    <h1>Profile</h1>
+       <EditUser/>
     </div>
   );
 }
