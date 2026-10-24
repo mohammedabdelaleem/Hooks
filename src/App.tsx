@@ -1,14 +1,17 @@
 import './App.css'
-import Dashboard from './Components/Dashboard'
-import Navbar from './Components/Navbar'
+import CustomeDashboard from './Components/CustomeDashboard'
+
 import ProfileProvider from './Context/Profile/ProfileProvider'
 
 function App() {
 
   return (
     <ProfileProvider>
-      <Navbar />
-      <Dashboard />
+      {/* <Navbar />
+      <Dashboard /> */}
+
+
+      <CustomeDashboard />
     </ProfileProvider>
   )
 }
